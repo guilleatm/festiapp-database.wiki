@@ -17,7 +17,7 @@ A partir de aquí, tenemos dos opciones, acceder a los festivales o a los grupos
 | Festivales	| festis	| https://guilleatm.github.io/festiapp-database/festis/	|
 | Grupos	| groups	| https://guilleatm.github.io/festiapp-database/groups/ |
 
-Una vez en el directorio adecuado podremos obtener la información tanto de los festivales como de log grupos añadiendo a la url la **clave** + .json, es decir (ejemplo para grupos) groups.json --> "https://guilleatm.github.io/festiapp-database/groups/groups.json".
+Una vez en el directorio adecuado podremos obtener la información tanto de los festivales como de los grupos añadiendo a la url la **clave** + .json, es decir (ejemplo para grupos) groups.json --> "https://guilleatm.github.io/festiapp-database/groups/groups.json".
 
 Para los logos tanto de los festivales como de los grupos, accederemos al directorio logos dentro del respectivo directorio. Aquí tenemos las imágenes de los logos de los festivales y grupos. Para de forma programática saber qué logo es de qué grupo o festival, hemos de saber que el nombre del fichero está compuesto por:
 
@@ -25,3 +25,5 @@ Para los logos tanto de los festivales como de los grupos, accederemos al direct
 * Fromato de imagen (group.logo_type / festi.logo_type)
 
 > Estas dos variables están guardadas en los .json
+
+> Para el festival Pirata Rock, con id: pirata_rock y logo_type: .jpg, accedemos a la imagen con la url: "https://guilleatm.github.io/festiapp-database/festis/logos/pirata_rock.jpg"
