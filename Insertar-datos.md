@@ -1,7 +1,9 @@
-# Inserción de datos
+# Inserción
 
+Para insertar datos:
 Contactar con desarrollador guitmcode@gmail.com
 
-# Modificación de datos
+# Modificación
 
+Para modificar datos:
 Contactar con desarrollador guitmcode@gmail.com
