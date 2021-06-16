@@ -26,4 +26,15 @@ Para los logos tanto de los festivales como de los grupos, accederemos al direct
 
 > Estas dos variables están guardadas en los .json
 
-> Para el festival Pirata Rock, con id: pirata_rock y logo_type: .jpg, accedemos a la imagen con la url: "https://guilleatm.github.io/festiapp-database/festis/logos/pirata_rock.jpg"
+Para el festival Pirata Rock, con id: pirata_rock y logo_type: .jpg, accedemos a la imagen con la url: "https://guilleatm.github.io/festiapp-database/festis/logos/pirata_rock.jpg"
+
+# IDs
+
+Las IDs de los festivales y grupos están compuestas tal que:
+
+1. Nombre del *group* o *festi* (clave.name).
+2. Pasamos todo a minúsculas.
+3. Sustituimos los espacios por *barra baja* (_)
+
+Para el festival con name: Pirata Rock, su id sería "pirata_rock"
+Para el grupo con name: Los de Marras, su id sería "los_de_marras"
