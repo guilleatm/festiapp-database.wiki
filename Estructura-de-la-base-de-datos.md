@@ -1,5 +1,5 @@
-# ...
-> Se puede ver fácilmente la estructura de la base de datos echándole un vistazo a la estructura de carpetas y a los archivos del repositorio [festiapp-database](https://github.com/guilleatm/festiapp-database). (rama main)
+# Previo
+ºSe puede ver fácilmente la estructura de la base de datos echándole un vistazo a la estructura de carpetas y a los archivos del repositorio [festiapp-database](https://github.com/guilleatm/festiapp-database). (rama main)
 
 > Aunque los datos están guardados en ficheros JSON, hablaremos de *tablas*. Cada elemento (fila) de la *tabla* será un *objeto*
 
@@ -48,6 +48,6 @@ En general, son bastante intuitivos.
 
 Las uris se pueden obtener [aquí](https://www.spotifycodes.com/#) pegando el enlace de la canción / grupo y dándole a **Get spotify code**.  
 El enlace de la canción grupo lo podemos obtener tanto en la aplicación de escritorio de spotify como en el reproductor web.  
-Click derecho (o click 'normal' en los tres puntitos) y Compartir --> Copiar enlace <de la canción>
+Click derecho (o click 'normal' en los tres puntitos), Compartir --> Copiar enlace <de la canción poe ejemplo>
 
 [¿Qué son las uris?](https://community.spotify.com/t5/FAQs/What-s-a-Spotify-URI/ta-p/919201)
