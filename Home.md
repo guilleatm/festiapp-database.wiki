@@ -6,5 +6,5 @@ El objetivo de la festiapp es dar a conocer el mundo de los festivales y la mús
 
 La app está siendo desarrollada por un único programador y llenar una base de datos es un trabajo cansado y tendioso para una sola persona, por esto mismo, la intención es que cualquier persona, pueda añadir información (que obviamente será revisada).
 
-En esta wiki vamos a ver cómo ayudar a llenar la base de datos.  
-También veremos su estructura para poder utilizarla.
+En esta wiki vamos a ver cómo ayudar a [llenar la base de datos](https://github.com/guilleatm/festiapp-database/wiki/Insertar-datos).  
+También veremos su [estructura](https://github.com/guilleatm/festiapp-database/wiki/Estructura-de-la-base-de-datos) para poder utilizarla.
