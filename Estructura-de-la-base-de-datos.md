@@ -36,5 +36,18 @@ Las IDs de los festivales y grupos están compuestas tal que:
 2. Pasamos todo a minúsculas.
 3. Sustituimos los espacios por *barra baja* (_)
 
-Para el festival con name: Pirata Rock, su id sería "pirata_rock"
+Para el festival con name: Pirata Rock, su id sería "pirata_rock"  
 Para el grupo con name: Los de Marras, su id sería "los_de_marras"
+
+# Otros campos
+
+El resto de los campos pueden ir variando ya que la base de datos está en desarrollo, por esto mismo no hay documentación.  
+En general, son bastante intuitivos.
+
+# Uris
+
+Las uris se pueden obtener [aquí](https://www.spotifycodes.com/#) pegando el enlace de la canción / grupo y dándole a **Get spotify code**.  
+El enlace de la canción grupo lo podemos obtener tanto en la aplicación de escritorio de spotify como en el reproductor web.  
+Click derecho (o click 'normal' en los tres puntitos) y Compartir --> Copiar enlace <de la canción>
+
+[¿Qué son las uris?](https://community.spotify.com/t5/FAQs/What-s-a-Spotify-URI/ta-p/919201)
