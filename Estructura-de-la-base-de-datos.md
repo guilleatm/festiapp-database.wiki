@@ -1,1 +1,27 @@
+# ...
 > Se puede ver fácilmente la estructura de la base de datos echándole un vistazo a la estructura de carpetas y a los archivos del repositorio [festiapp-database](https://github.com/guilleatm/festiapp-database). (rama main)
+
+> Aunque los datos están guardados en ficheros JSON, hablaremos de *tablas*. Cada elemento (fila) de la *tabla* será un *objeto*
+
+## Contenido JSON
+La base de datos contiene 2 archivos JSON, serán nuestras *tablas*, la tabla **groups** y la tabla **festis**. Cada fila de la *tabla* contiene información sobre un *objeto*, es decir un grupo o un festival.
+
+## Leer datos
+Gracias al servicio de Github Pages, tendremos una web estática que nos puede devolver ficheros *.json*.
+La url base es "https://guilleatm.github.io/festiapp-database/" , esta nos lleva a la [página principal de la base de datos](https://guilleatm.github.io/festiapp-database/).
+
+A partir de aquí, tenemos dos opciones, acceder a los festivales o a los grupos.
+
+| Acceso a	| Clave		| Url							|
+| -:		| ------------- | ----------------------------------------------------- |
+| Festivales	| festis	| https://guilleatm.github.io/festiapp-database/festis/	|
+| Grupos	| groups	| https://guilleatm.github.io/festiapp-database/groups/ |
+
+Una vez en el directorio adecuado podremos obtener la información tanto de los festivales como de log grupos añadiendo a la url la **clave** + .json, es decir (ejemplo para grupos) groups.json --> "https://guilleatm.github.io/festiapp-database/groups/groups.json".
+
+Para los logos tanto de los festivales como de los grupos, accederemos al directorio logos dentro del respectivo directorio. Aquí tenemos las imágenes de los logos de los festivales y grupos. Para de forma programática saber qué logo es de qué grupo o festival, hemos de saber que el nombre del fichero está compuesto por:
+
+* ID del grupo o festi (group.id / festi.id)
+* Fromato de imagen (group.logo_type / festi.logo_type)
+
+> Estas dos variables están guardadas en los .json
