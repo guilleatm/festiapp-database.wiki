@@ -1,0 +1,1 @@
+> Se puede ver fácilmente la estructura de la base de echándole un vistazo a la estructura de carpetas y a los archivos del repositorio 
